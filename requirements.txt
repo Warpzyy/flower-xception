@@ -1,0 +1,8 @@
+tensorflow==2.15.0
+flask==3.0.3
+numpy==1.26.4
+pillow==10.3.0
+gunicorn==22.0.0
+werkzeug==3.0.3
+scipy==1.11.4
+huggingface_hub==0.23.4
